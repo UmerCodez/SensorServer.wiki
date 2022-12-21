@@ -1,5 +1,10 @@
 # Real time plot of Accelerometer using PyQtGraph
 
+After running the script (given below) you should see something like this
+
+![result](https://user-images.githubusercontent.com/35717992/208961337-0f69757e-e85b-4637-8c39-fa5554d85921.gif)
+
+
 Make sure you have [pyqtgraph](https://www.pyqtgraph.org/) installed
 
 ```python
@@ -129,8 +134,7 @@ sys.exit(app.exec_())
 
 ```
 
-After running the above script you should see something like this
 
 
-![result](https://user-images.githubusercontent.com/35717992/208961337-0f69757e-e85b-4637-8c39-fa5554d85921.gif)
+
 
