@@ -5,7 +5,7 @@ After running the script (given below) you should see something like this
 ![result](https://user-images.githubusercontent.com/35717992/208961337-0f69757e-e85b-4637-8c39-fa5554d85921.gif)
 
 
-Make sure you have [pyqtgraph](https://www.pyqtgraph.org/) installed
+Make sure you have [pyqtgraph](https://www.pyqtgraph.org/) installed and set sampling rate to **1000μs** from app settings
 
 ```python
 """
