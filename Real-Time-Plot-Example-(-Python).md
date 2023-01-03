@@ -9,8 +9,6 @@ Make sure you have [pyqtgraph](https://www.pyqtgraph.org/) installed and set sam
 
 ```python
 """
-Author : Umer Farooq
-
 Python code to show real time plot from live accelerometer's
 data recieved via SensorServer app over websocket 
 
