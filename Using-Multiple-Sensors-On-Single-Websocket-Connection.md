@@ -50,3 +50,5 @@ def connect(url):
 connect('ws://192.168.0.101:8080/sensors/connect?types=["android.sensor.accelerometer","android.sensor.gyroscope","android.sensor.light","android.sensor.magnetic_field"]')  
 
 ```
+
+Also See [Connecting to Multiple Sensors Using Threading in Python](https://github.com/umer0586/SensorServer/wiki/Connecting-to-Multiple-Sensors-Using-Threading-in-Python)
