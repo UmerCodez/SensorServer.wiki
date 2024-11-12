@@ -5,8 +5,14 @@ import websocket
 import json
 import threading
 
-def on_sensor_event(sensor_type,values,timestamp):
-    print(f" type = {sensor_type} values = {values}  timestamp = {timestamp}")
+def on_accelerometer_event(values,timestamp):
+    print(f"acclerometer values = {values}  timestamp = {timestamp}")
+
+def on_gyroscope_event(values,timestamp):
+    print(f"gyroscope values = {values}  timestamp = {timestamp}")
+
+def on_magnetic_field_event(values,timestamp):
+    print(f"magnetic field values = {values}  timestamp = {timestamp}")
 
 
 class Sensor:
@@ -20,7 +26,7 @@ class Sensor:
         values = json.loads(message)['values']
         timestamp = json.loads(message)['timestamp']
 
-        self.on_sensor_event(sensor_type = self.sensor_type, values = values, timestamp = timestamp)
+        self.on_sensor_event(values = values, timestamp = timestamp)
 
     def on_error(self,ws, error):
         print("error occurred")
@@ -47,11 +53,12 @@ class Sensor:
         thread = threading.Thread(target=self.make_websocket_connection)
         thread.start() 
 
-address = "192.168.0.101:8080"
+address = "192.168.18.3:8080"
 
-Sensor(address = address, sensor_type="android.sensor.accelerometer", on_sensor_event=on_sensor_event).connect()
-Sensor(address = address, sensor_type="android.sensor.gyroscope",on_sensor_event=on_sensor_event).connect()
-Sensor(address = address, sensor_type="android.sensor.magnetic_field",on_sensor_event=on_sensor_event).connect()
+Sensor(address = address, sensor_type="android.sensor.accelerometer", on_sensor_event=on_accelerometer_event).connect()
+Sensor(address = address, sensor_type="android.sensor.gyroscope",on_sensor_event=on_gyroscope_event).connect()
+Sensor(address = address, sensor_type="android.sensor.magnetic_field",on_sensor_event=on_magnetic_field_event).connect()
+
 
 
 ```
